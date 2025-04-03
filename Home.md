@@ -18,7 +18,7 @@ The Vibe Security Wiki expands on the [[Web App Security Checklist](https://gith
 ### Advanced Topics
 * [[API Security Best Practices](https://github.com/astoj/vibe-security/wiki/API-Security-Best-Practices)](API-Security)
 * [[Security Testing Methodologies](https://github.com/astoj/vibe-security/wiki/Security-Testing-Methodologies)](Security-Testing)
-* [[Incident Response Planning](https://claude.ai/chat/Incident-Response)](Incident-Response)
+* [[Incident Response Planning](https://github.com/astoj/vibe-security/wiki/Incident-Response-Planning)](Incident-Response)
 * [[Infrastructure as Code Security](https://claude.ai/chat/IaC-Security)](IaC-Security)
 
 ## Contributing to the Wiki
