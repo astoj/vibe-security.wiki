@@ -1,0 +1,35 @@
+# Vibe Security Wiki
+
+Welcome to the Vibe Security Wiki! This resource provides in-depth information about web application security concepts, best practices, and implementation guidance.
+
+## Purpose
+
+The Vibe Security Wiki expands on the [[Web App Security Checklist](https://github.com/astoj/vibe-security/blob/main/web_app_security.md)](https://github.com/astoj/vibe-security/blob/main/web_app_security.md) with detailed explanations, practical examples, and implementation guides for each security concept.
+
+## Navigation
+
+### Core Security Concepts
+* [[Authentication In-Depth](https://claude.ai/chat/Authentication-In-Depth)](Authentication-In-Depth)
+* [[Role-Based Access Control (RBAC) Explained](https://claude.ai/chat/RBAC-Explained)](RBAC-Explained)
+* [[Sensitive Data Handling Guidelines](https://claude.ai/chat/Sensitive-Data-Handling)](Sensitive-Data-Handling)
+* [[Input Validation Best Practices](https://claude.ai/chat/Input-Validation)](Input-Validation)
+* [[Database Security Deep Dive](https://claude.ai/chat/Database-Security)](Database-Security)
+
+### Advanced Topics
+* [[API Security Best Practices](https://claude.ai/chat/API-Security)](API-Security)
+* [[Security Testing Methodologies](https://claude.ai/chat/Security-Testing)](Security-Testing)
+* [[Incident Response Planning](https://claude.ai/chat/Incident-Response)](Incident-Response)
+* [[Infrastructure as Code Security](https://claude.ai/chat/IaC-Security)](IaC-Security)
+
+## Contributing to the Wiki
+
+We welcome contributions to this Wiki! If you have expertise in web application security and would like to contribute:
+
+1. Review existing content to understand the style and depth
+2. Create a new page or enhance existing content
+3. Ensure information is accurate and follows industry best practices
+4. Include practical examples and implementation guidance where possible
+
+## About [Vibe Security](https://github.com/astoj/vibe-security)
+
+This Wiki is part of the [Vibe Security](https://github.com/astoj/vibe-security) project, created by [[Alex Stojcic](https://www.linkedin.com/in/alexstojcic/)](https://www.linkedin.com/in/alexstojcic/).
