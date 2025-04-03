@@ -9,7 +9,7 @@ The Vibe Security Wiki expands on the [[Web App Security Checklist](https://gith
 ## Navigation
 
 ### Core Security Concepts
-* [[Authentication In-Depth](https://claude.ai/chat/Authentication-In-Depth)](Authentication-In-Depth)
+* [[Authentication In-Depth](https://github.com/astoj/vibe-security/wiki/Authentication-In%E2%80%90Depth)](Authentication-In-Depth)
 * [[Role-Based Access Control (RBAC) Explained](https://claude.ai/chat/RBAC-Explained)](RBAC-Explained)
 * [[Sensitive Data Handling Guidelines](https://claude.ai/chat/Sensitive-Data-Handling)](Sensitive-Data-Handling)
 * [[Input Validation Best Practices](https://claude.ai/chat/Input-Validation)](Input-Validation)
