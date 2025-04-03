@@ -13,7 +13,7 @@ The Vibe Security Wiki expands on the [[Web App Security Checklist](https://gith
 * [[Role-Based Access Control (RBAC) Explained](https://github.com/astoj/vibe-security/wiki/Role%E2%80%90Based-Access-Control-(RBAC)-Explained)](RBAC-Explained)
 * [[Sensitive Data Handling Guidelines](https://github.com/astoj/vibe-security/wiki/Sensitive-Data-Handling-Guidelines)](Sensitive-Data-Handling)
 * [[Input Validation Best Practices](https://github.com/astoj/vibe-security/wiki/Input-Validation-Best-Practices)](Input-Validation)
-* [[Database Security Deep Dive](https://claude.ai/chat/Database-Security)](Database-Security)
+* [[Database Security Deep Dive](https://github.com/astoj/vibe-security/wiki/Database-Security-Deep-Dive)](Database-Security)
 
 ### Advanced Topics
 * [[API Security Best Practices](https://claude.ai/chat/API-Security)](API-Security)
