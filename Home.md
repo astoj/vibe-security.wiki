@@ -4,7 +4,7 @@ Welcome to the Vibe Security Wiki! This resource provides in-depth information a
 
 ## Purpose
 
-The Vibe Security Wiki expands on the [[Web App Security Checklist](https://github.com/astoj/vibe-security/blob/main/web_app_security.md)](https://github.com/astoj/vibe-security/blob/main/web_app_security.md) with detailed explanations, practical examples, and implementation guides for each security concept.
+The Vibe Security Wiki expands on the [[Web App Security Checklist](https://github.com/astoj/vibe-security/blob/main/web-app-security.md)](https://github.com/astoj/vibe-security/blob/main/web-app-security.md) with detailed explanations, practical examples, and implementation guides for each security concept.
 
 ## Navigation
 
