@@ -22,16 +22,98 @@ Legal Counsel | Advises on legal obligations and liabilities | In-house or Exter
 Executive Sponsor | Makes high-level decisions, approves resources | CIO/CTO/CEO
 
 
-<h3>Documentation &amp; Resources</h3>
+<h2>2. Detection &amp; Analysis Phase</h2>
+<h3>Detection Sources and Monitoring</h3>
 <ol>
-<li><strong>Incident Response Plan Document</strong>
+<li>
+<p><strong>Log Sources to Monitor</strong>:</p>
 <ul>
-<li>Team structure and contact information</li>
-<li>Incident classification criteria</li>
-<li>Response procedures for each incident type</li>
-<li>Escalation procedures</li>
-<li>Communication templates</li>
-<li>Evidence collection guidelines</li>
+<li>Web application logs</li>
+<li>Network traffic logs</li>
+<li>Database audit logs</li>
+<li>Authentication logs</li>
+<li>API access logs</li>
+<li>System logs</li>
+<li>Cloud platform logs</li>
+<li>WAF alerts</li>
 </ul>
 </li>
+<li>
+<p><strong>SIEM Implementation</strong>:</p>
+</li>
+</ol>
+<pre><code class="language-yaml"># Example ELK Stack Configuration (elasticsearch.yml)
+xpack.security.enabled: true
+xpack.monitoring.enabled: true
+xpack.watcher.enabled: true
+
+# Example Alert Rule (Watcher)
+{
+  "trigger": {
+    "schedule": {
+      "interval": "5m"
+    }
+  },
+  "input": {
+    "search": {
+      "request": {
+        "indices": ["web-logs-*"],
+        "body": {
+          "query": {
+            "bool": {
+              "must": [
+                {"match": {"response_code": 403}},
+                {"range": {"@timestamp": {"gte": "now-5m"}}}
+              ]
+            }
+          },
+          "size": 0,
+          "aggs": {
+            "ips": {
+              "terms": {"field": "client_ip"},
+              "aggs": {
+                "paths": {"terms": {"field": "uri_path"}}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "condition": {
+    "script": {
+      "source": "return ctx.payload.aggregations.ips.buckets.any(bucket -&gt; bucket.doc_count &gt; 20)"
+    }
+  },
+  "actions": {
+    "notify_security": {
+      "webhook": {
+        "scheme": "https",
+        "host": "alerts.example.com",
+        "port": 443,
+        "method": "post",
+        "path": "/api/security_alerts",
+        "body": "{ \"alert\": \"Potential brute force attack detected from multiple IPs\" }"
+      }
+    }
+  }
+}
+</code></pre>
+<ol start="3">
+<li><strong>Detection Examples</strong>:</li>
+</ol>
+<p>Example suspicious patterns in Apache logs:</p>
+<pre><code># SQL Injection attempt
+192.168.1.100 - - [10/Apr/2023:13:45:15 +0000] "GET /search?q=test'%20OR%201=1-- HTTP/1.1" 200 1453
+
+# Path traversal attempt
+192.168.1.101 - - [10/Apr/2023:14:22:43 +0000] "GET /download?file=../../../etc/passwd HTTP/1.1" 403 291
+
+# XSS attempt
+192.168.1.102 - - [10/Apr/2023:15:10:22 +0000] "POST /comment HTTP/1.1" 200 342
+POST data: comment=&lt;script&gt;alert(document.cookie)&lt;/script&gt;
+</code></pre>
+<h3>Initial Assessment Process</h3>
+<ol>
+<li>**Triage</li>
 </ol></body></html>
